@@ -10,12 +10,12 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
   
 ### 🧐 More About Me:
 
-- 🔭 &nbsp; I’m currently working on bridging the gap between **VLSI Design** and **Artificial Intelligence**.
-- 🤝 &nbsp; I’m looking to collaborate on [antigravity-awesome-skills](https://github.com/KishoreDamam/antigravity-awesome-skills)
-- 🌱 &nbsp; I’m deeply interested in hardware verification (SystemVerilog), AI agents, and Linux development.
-- 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/KishoreDamam?tab=repositories)
-- 🌐 &nbsp; Check out my [Neural Silicon Portfolio](https://neural-silicon.vercel.app/)
-- 💬 &nbsp; Ask me about **VLSI**, **AI/Agentic Workflows**, or **SystemVerilog**.
+- ⚡ &nbsp; Professionally grounded in **VLSI Design**, building hardware systems with precision that "can't afford to fail".
+- 🔭 &nbsp; Currently building on the cutting edge of **Generative AI**, **RAG**, and autonomous Agentic workflows.
+- 🏗️ &nbsp; Actively shipping robust, full-stack tools applying **Next.js**, **Node.js**, **TypeScript**, and **Python**.
+- 🧠 &nbsp; Creator of [VLSI-AGKit](https://github.com/KishoreDamam/VLSI-agkit) (Agentic AI framework for ASIC/FPGA) and the **LifeOS** automation suite.
+- 🌐 &nbsp; Read my engineering thoughts and experiments on my portfolio blog: [Neural Silicon](https://neural-silicon.vercel.app/)
+- 💬 &nbsp; Ask me about **hardware validation**, **Agentic AI pipelines**, or building **resilient software products**.
 
 <br/>
 
