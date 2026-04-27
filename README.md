@@ -14,6 +14,7 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 - 🤝 &nbsp; I’m looking to collaborate on [antigravity-awesome-skills](https://github.com/KishoreDamam/antigravity-awesome-skills)
 - 🌱 &nbsp; I’m deeply interested in hardware verification (SystemVerilog), AI agents, and Linux development.
 - 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/KishoreDamam?tab=repositories)
+- 🌐 &nbsp; Check out my [Neural Silicon Portfolio](https://neural-silicon.vercel.app/)
 - 💬 &nbsp; Ask me about **VLSI**, **AI/Agentic Workflows**, or **SystemVerilog**.
 
 <br/>
@@ -46,20 +47,20 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 <p align=center>
   <div align=center>
     <a href="https://github.com/KishoreDamam" title="Go to Source">
-      <img align="left" width=390 src="https://streak-stats.demolab.com/?user=KishoreDamam&theme=react&border=61dafb&hide_border=true" alt="KishoreDamam" />
+      <img align="left" width=390 src="https://streak-stats.demolab.com/?user=KishoreDamam&background=050505&ring=00F3FF&fire=00F3FF&currStreakLabel=00F3FF&border=00F3FF&stroke=00F3FF&dates=e0e0e0&sideLabels=e0e0e0&sideNums=e0e0e0&currStreakNum=e0e0e0&hide_border=true" alt="KishoreDamam" />
     </a>
     <a href="https://github.com/KishoreDamam" title="Go to Source">
-      <img align="right" width=390 src="https://github-readme-stats.vercel.app/api?username=KishoreDamam&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
+      <img align="right" width=390 src="https://github-readme-stats.vercel.app/api?username=KishoreDamam&show_icons=true&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&hide_border=true" />
     </a>
   </div>
   <br><br><br><br><br><br><br><br><br>
   <div align=center>
     <a href="https://github.com/KishoreDamam">
-      <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishoreDamam&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&layout=compact&border_color=61dafb&hide_border=true&size_weight=0.5&count_weight=0.5" />
+      <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishoreDamam&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&layout=compact&hide_border=true&size_weight=0.5&count_weight=0.5" />
     </a>
   </div>
   <br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KishoreDamam&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KishoreDamam&bg_color=050505&color=00F3FF&line=00F3FF&point=00F3FF&area=true&hide_border=true" width="100%"/>
 </p>
 
 <hr>
@@ -67,12 +68,12 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 <h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
 <br>
 <div width="100%" align="center">
-  <a align="left" href="https://github.com/KishoreDamam/antigravity-awesome-skills" title="Agentic Skills"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=antigravity-awesome-skills&theme=react&border_color=61dafb&border_radius=10"></a>
-  <a align="right" href="https://github.com/KishoreDamam/uart_vip" title="UART VIP"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=uart_vip&theme=react&border_color=61dafb&border_radius=10"></a>
+  <a align="left" href="https://github.com/KishoreDamam/antigravity-awesome-skills" title="Agentic Skills"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=antigravity-awesome-skills&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
+  <a align="right" href="https://github.com/KishoreDamam/uart_vip" title="UART VIP"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=uart_vip&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
 </div>
 <br/><br/><br/><br/><br/><br/>
 <div width="100%" align="center">
-  <a align="left" href="https://github.com/KishoreDamam/VLSI-agkit" title="VLSI AgKit"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=VLSI-agkit&theme=react&border_color=61dafb&border_radius=10"></a>
-  <a align="right" href="https://github.com/KishoreDamam/hp-omen-linux-module" title="Omen Linux"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=hp-omen-linux-module&theme=react&border_color=61dafb&border_radius=10"></a>
+  <a align="left" href="https://github.com/KishoreDamam/VLSI-agkit" title="VLSI AgKit"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=VLSI-agkit&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
+  <a align="right" href="https://github.com/KishoreDamam/hp-omen-linux-module" title="Omen Linux"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=hp-omen-linux-module&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
 </div>
 <br/><br/><br/><br/><br/><br/>
