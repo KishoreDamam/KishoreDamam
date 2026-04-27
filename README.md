@@ -12,8 +12,8 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 
 - ⚡ &nbsp; Professionally grounded in **VLSI Design**, building hardware systems with precision that "can't afford to fail".
 - 🔭 &nbsp; Currently building on the cutting edge of **Generative AI**, **RAG**, and autonomous Agentic workflows.
-- 🏗️ &nbsp; Actively shipping robust, full-stack tools applying **Next.js**, **Node.js**, **TypeScript**, and **Python**.
-- 🧠 &nbsp; Creator of [VLSI-AGKit](https://github.com/KishoreDamam/VLSI-agkit) (Agentic AI framework for ASIC/FPGA) and the **LifeOS** automation suite.
+- 🏗️ &nbsp; Actively playing with full-stack tools **Next.js**, **Node.js**, **TypeScript**, and **Python**.
+- 🧠 &nbsp; Creator of [VLSI-AGKit](https://github.com/KishoreDamam/VLSI-agkit) (Agentic AI framework for ASIC/FPGA) and the **LifeOS** (Personal Project) automation suite.
 - 🌐 &nbsp; Read my engineering thoughts and experiments on my portfolio blog: [Neural Silicon](https://neural-silicon.vercel.app/)
 - 💬 &nbsp; Ask me about **hardware validation**, **Agentic AI pipelines**, or building **resilient software products**.
 
@@ -43,6 +43,9 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 <hr>
 
 <h2 align="center">⚡ Stats ⚡</h2>
+<p align="center">
+  <img src="https://img.shields.io/badge/Total%20Repositories-5%20Public%20%7C%20XX%20Private-00F3FF?style=for-the-badge&logo=github&logoColor=black&labelColor=050505" alt="Repo Count" />
+</p>
 <br>
 <p align=center>
   <div align=center>
@@ -50,7 +53,7 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
       <img align="left" width=390 src="https://streak-stats.demolab.com/?user=KishoreDamam&background=050505&ring=00F3FF&fire=00F3FF&currStreakLabel=00F3FF&border=00F3FF&stroke=00F3FF&dates=e0e0e0&sideLabels=e0e0e0&sideNums=e0e0e0&currStreakNum=e0e0e0&hide_border=true" alt="KishoreDamam" />
     </a>
     <a href="https://github.com/KishoreDamam" title="Go to Source">
-      <img align="right" width=390 src="https://github-readme-stats.vercel.app/api?username=KishoreDamam&show_icons=true&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&hide_border=true" />
+      <img align="right" width=390 src="https://github-readme-stats.vercel.app/api?username=KishoreDamam&show_icons=true&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&hide_border=true&count_private=true&include_all_commits=true" />
     </a>
   </div>
   <br><br><br><br><br><br><br><br><br>
@@ -64,16 +67,3 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 </p>
 
 <hr>
-
-<h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
-<br>
-<div width="100%" align="center">
-  <a align="left" href="https://github.com/KishoreDamam/antigravity-awesome-skills" title="Agentic Skills"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=antigravity-awesome-skills&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
-  <a align="right" href="https://github.com/KishoreDamam/uart_vip" title="UART VIP"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=uart_vip&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
-</div>
-<br/><br/><br/><br/><br/><br/>
-<div width="100%" align="center">
-  <a align="left" href="https://github.com/KishoreDamam/VLSI-agkit" title="VLSI AgKit"><img align="left" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=VLSI-agkit&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
-  <a align="right" href="https://github.com/KishoreDamam/hp-omen-linux-module" title="Omen Linux"><img align="right" height="115" src="https://github-readme-stats.vercel.app/api/pin/?username=KishoreDamam&repo=hp-omen-linux-module&bg_color=050505&title_color=00F3FF&text_color=e0e0e0&icon_color=00F3FF&border_color=00F3FF&border_radius=10"></a>
-</div>
-<br/><br/><br/><br/><br/><br/>
