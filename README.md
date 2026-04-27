@@ -1,34 +1,58 @@
-<div align="center">
-  <h1>Hi there, I'm Kishore Damam! 👋</h1>
-  <h3>VLSI Engineer | AI Enthusiast</h3>
-</div>
+<h1 align="center">
+  <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"> नमस्ते (Namaste)🙏🏻, I'm Kishore Damam!
+</h1>
 
----
+<h3 align="center">VLSI Engineer | AI Enthusiast</h3>
 
-### 👨‍💻 About Me
-- 🔭 I’m currently working on bridging the gap between **VLSI Design** and **Artificial Intelligence**.
-- 🌱 I’m deeply interested in hardware verification (SystemVerilog), AI agents, and Linux development.
-- 💬 Ask me about **VLSI**, **AI/Agentic Workflows**, or **SystemVerilog**.
+<br>
 
-### 🛠️ Tech Stack & Skills
-- **Hardware & Verification:** SystemVerilog, Makefiles, VLSI Design Principles
-- **Software & AI:** Python, TypeScript, AI Agent Tooling (Claude/Antigravity/Cursor)
-- **Systems:** C, Linux Module Development
+### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...
 
-### 🚀 Featured Projects
-- 🤖 [**antigravity-awesome-skills**](https://github.com/KishoreDamam/antigravity-awesome-skills) - The Ultimate Collection of 700+ Agentic Skills for Claude Code/Antigravity/Cursor. Python-based, battle-tested skills for AI agents.
-- 🔌 [**uart_vip**](https://github.com/KishoreDamam/uart_vip) - A Verification IP for UART implemented in SystemVerilog.
-- ⚙️ [**VLSI-agkit**](https://github.com/KishoreDamam/VLSI-agkit) - Tooling and automation for VLSI workflows.
-- 💻 [**hp-omen-linux-module**](https://github.com/KishoreDamam/hp-omen-linux-module) - C module to control HP Omen keyboard lighting and performance settings in Linux.
+```javascript
+const kishore = {
+  name: "Kishore Damam",
+  pronouns: ["he", "him"],
+  passion: ["VLSI Design", "Artificial Intelligence", "Hardware Verification"],
+  askMeAbout: [
+    "SystemVerilog", 
+    "AI/Agentic Workflows", 
+    "Linux Module Development"
+  ],
+  technologies: {
+    hardware: ["SystemVerilog", "Makefiles", "VLSI Architecture"],
+    software: ["Python", "TypeScript", "C"],
+    ai: ["Claude", "Antigravity", "Cursor", "Agentic Systems"],
+    systems: ["Linux"]
+  },
+  currentFocus: "Bridging the gap between VLSI Design and AI Tools 🚀",
+  funFact: "Hardware bugs just take a *little* longer to patch than software bugs."
+};
+```
 
-### 📈 GitHub Stats
+### <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="50"> I love connecting with different people so if you want to say hi, I'll be happy to meet you more! 😊
+
 <div align="center">
   <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=KishoreDamam&show_icons=true&theme=radical" alt="KishoreDamam's GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KishoreDamam&theme=radical" alt="KishoreDamam's GitHub Streak" />
+  <p>
+    <img align="center" src="https://github-readme-stats.vercel.app/api?username=KishoreDamam&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="KishoreDamam's GitHub Stats" />
+  </p>
+  <p>
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KishoreDamam&layout=compact&theme=radical" alt="KishoreDamam's Top Languages" />
+  </p>
+  <p>
+    <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=KishoreDamam&theme=radical" alt="KishoreDamam's GitHub Streak" />
+  </p>
+  <br>
 </div>
 
----
+### 🚀 Featured Projects
+
+- 🤖 [**antigravity-awesome-skills**](https://github.com/KishoreDamam/antigravity-awesome-skills) - The Ultimate Collection of 700+ Agentic Skills for Claude Code/Antigravity.
+- 🔌 [**uart_vip**](https://github.com/KishoreDamam/uart_vip) - A Verification IP for UART implemented in SystemVerilog.
+- ⚙️ [**VLSI-agkit**](https://github.com/KishoreDamam/VLSI-agkit) - Tooling and automation for VLSI workflows.
+
+<br>
+
 <div align="center">
-  <i>Let's connect and build something awesome!</i>
+  <i>If you are forking my repositories, please do not forget to star them! ⭐</i>
 </div>
