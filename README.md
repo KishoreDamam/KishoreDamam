@@ -21,12 +21,23 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 ## Things I use on a daily basis
 
 <p align="left">  
-  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=python&svgfill=3776AB"></a>
-  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=typescript&svgfill=3178C6"></a>
-  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=c&svgfill=A8B9CC"></a>
-  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=cplusplus&svgfill=00599C"></a>
-  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=linux&svgfill=FCC624"></a>
-  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=github&svgfill=ffffff"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=c&svgfill=A8B9CC" title="C"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=cplusplus&svgfill=00599C" title="C++"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=python&svgfill=3776AB" title="Python"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=typescript&svgfill=3178C6" title="TypeScript"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=javascript&svgfill=F7DF1E" title="JavaScript"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=gnubash&svgfill=4EAA25" title="Bash"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=linux&svgfill=FCC624" title="Linux"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=ubuntu&svgfill=E95420" title="Ubuntu"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=arduino&svgfill=00979D" title="Arduino"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=raspberrypi&svgfill=A22846" title="Raspberry Pi"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=tensorflow&svgfill=FF6F00" title="TensorFlow"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=pytorch&svgfill=EE4C2C" title="PyTorch"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=openai&svgfill=412991" title="OpenAI"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=git&svgfill=F05032" title="Git"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=github&svgfill=ffffff" title="GitHub"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=cmake&svgfill=064F8C" title="CMake"></a>
+  <a href="#"><img src="https://readme-components.vercel.app/api?component=logo&fill=black&logo=docker&svgfill=2496ED" title="Docker"></a>
 </p>
 
 <hr>
