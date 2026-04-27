@@ -44,7 +44,7 @@ I am a versatilist and easily adapt to different hats (VLSI Engineer ⚡, Techni
 
 <h2 align="center">⚡ Stats ⚡</h2>
 <p align="center">
-  <img src="https://img.shields.io/badge/Total%20Repositories-5%20Public%20%7C%20XX%20Private-00F3FF?style=for-the-badge&logo=github&logoColor=black&labelColor=050505" alt="Repo Count" />
+  <img src="https://img.shields.io/badge/Total%20Repositories-5%20Public%20%7C%2020%20Private-00F3FF?style=for-the-badge&logo=github&logoColor=black&labelColor=050505" alt="Repo Count" />
 </p>
 <br>
 <p align=center>
